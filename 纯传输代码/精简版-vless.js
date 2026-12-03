@@ -1,4 +1,4 @@
-const uuid = 'd342d11e-d424-4583-b36e-524ab1f0afa4';
+const uuid = '6342d11e-d424-4583-b36e-524ab1f0afa4';
 const bufferSize = 512 * 1024;
 const wsHighWaterMark = 4 * 1024 * 1024;
 const maxChunkLen = 4 * 1024;
